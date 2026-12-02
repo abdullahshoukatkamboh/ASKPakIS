@@ -1,0 +1,167 @@
+{
+  "crops": {
+    "wheat": {
+      "growth_stages": {
+        "initial": {
+          "days": 20,
+          "kc": 0.35
+        },
+        "development": {
+          "days": 30
+        },
+        "mid_season": {
+          "days": 60,
+          "kc": 1.15
+        },
+        "late_season": {
+          "days": 30,
+          "kc_end": 0.4
+        }
+      },
+      "root_depth_m": 1.2,
+      "typical_planting_window": "November"
+    },
+    "cotton": {
+      "growth_stages": {
+        "initial": {
+          "days": 30,
+          "kc": 0.35
+        },
+        "development": {
+          "days": 50
+        },
+        "mid_season": {
+          "days": 55,
+          "kc": 1.18
+        },
+        "late_season": {
+          "days": 45,
+          "kc_end": 0.6
+        }
+      },
+      "root_depth_m": 1.5,
+      "typical_planting_window": "May"
+    },
+    "sugarcane": {
+      "growth_stages": {
+        "initial": {
+          "days": 35,
+          "kc": 0.4
+        },
+        "development": {
+          "days": 60
+        },
+        "mid_season": {
+          "days": 190,
+          "kc": 1.25
+        },
+        "late_season": {
+          "days": 60,
+          "kc_end": 0.75
+        }
+      },
+      "root_depth_m": 1.8,
+      "typical_planting_window": "February"
+    },
+    "maize": {
+      "growth_stages": {
+        "initial": {
+          "days": 20,
+          "kc": 0.3
+        },
+        "development": {
+          "days": 35
+        },
+        "mid_season": {
+          "days": 40,
+          "kc": 1.2
+        },
+        "late_season": {
+          "days": 30,
+          "kc_end": 0.35
+        }
+      },
+      "root_depth_m": 1.3,
+      "typical_planting_window": "February (spring crop) or July (autumn crop)"
+    },
+    "rice": {
+      "growth_stages": {
+        "initial": {
+          "days": 30,
+          "kc": 1.05
+        },
+        "development": {
+          "days": 30
+        },
+        "mid_season": {
+          "days": 30,
+          "kc": 1.2
+        },
+        "late_season": {
+          "days": 30,
+          "kc_end": 0.6
+        }
+      },
+      "root_depth_m": 0.5,
+      "typical_planting_window": "July (Basmati transplanting, best by mid-July)",
+      "paddy": true
+    }
+  },
+  "soil_types": {
+    "loam": {
+      "field_capacity_pct": 27,
+      "wilting_point_pct": 13,
+      "infiltration_mm_per_hr": 13,
+      "paddy_percolation_mm_per_day": 5
+    },
+    "clay_loam": {
+      "field_capacity_pct": 32,
+      "wilting_point_pct": 17,
+      "infiltration_mm_per_hr": 6,
+      "paddy_percolation_mm_per_day": 2
+    },
+    "sandy_loam": {
+      "field_capacity_pct": 18,
+      "wilting_point_pct": 8,
+      "infiltration_mm_per_hr": 20,
+      "paddy_percolation_mm_per_day": 8
+    }
+  },
+  "sample_fields": {
+    "demo_field_1": {
+      "crop": "wheat",
+      "soil_type": "loam",
+      "area_acres": 5,
+      "irrigation_method": "canal_flood",
+      "planting_date": "2025-11-15",
+      "last_irrigation_date": "2026-01-10"
+    },
+    "demo_field_2": {
+      "crop": "cotton",
+      "soil_type": "clay_loam",
+      "area_acres": 8,
+      "irrigation_method": "tubewell_flood",
+      "planting_date": "2026-05-01",
+      "last_irrigation_date": "2026-06-20"
+    },
+    "demo_field_3": {
+      "crop": "rice",
+      "soil_type": "loam",
+      "area_acres": 3,
+      "irrigation_method": "flooded_paddy",
+      "planting_date": "2026-07-15",
+      "last_irrigation_date": null
+    }
+  },
+  "paddy": {
+    "saturation_mm": 200,
+    "water_layer_mm": 100,
+    "refill_at_mm": 50,
+    "stop_days_before_harvest": 10,
+    "source": "FAO Irrigation Water Management Training Manual No. 4, chapter 4 (Brouwer, Prins & Heibloem, 1989)"
+  },
+  "_notes": {
+    "kc": "Kc rises in a straight line from Kc ini to Kc mid during the development stage (FAO-56 eq. 66); the development stage has no Kc of its own.",
+    "paddy_percolation_mm_per_day": "FAO Training Manual No. 4: heavy soil 2, average soil 5, sandy soil 8 mm/day; clay loam, loam and sandy loam are matched to these three classes."
+  }
+}
